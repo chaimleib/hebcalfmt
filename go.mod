@@ -15,5 +15,5 @@ require (
 	github.com/dustin/go-humanize v1.0.1 // indirect
 	github.com/hebcal/gematriya v1.1.0 // indirect
 	github.com/hebcal/noaa-go v1.0.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
